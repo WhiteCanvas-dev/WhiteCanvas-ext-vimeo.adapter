@@ -1,3 +1,4 @@
 {
-  "vimeoAdapter.searchFilters.site.label": "Site"
+  "vimeoAdapter.searchFilters.site.label": "Site",
+  "vimeoAdapter.manifest.description": "An adapter that provides video information for Vimeo URLs to web-bookmark."
 }

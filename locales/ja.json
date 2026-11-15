@@ -1,3 +1,4 @@
 {
-  "vimeoAdapter.searchFilters.site.label": "サイト"
+  "vimeoAdapter.searchFilters.site.label": "サイト",
+  "vimeoAdapter.manifest.description": "Vimeo URL の動画情報を web-bookmark に提供するアダプター。"
 }
