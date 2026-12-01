@@ -1,21 +1,69 @@
 {
   "id": "vimeo.adapter",
   "name": "Vimeo Adapter",
-  "description": "Vimeo URL の動画情報を web-bookmark に提供するアダプター。",
+  "description": "Vimeo の動画の情報（作品名・投稿者・長さ・投稿日・説明）を web-bookmark に提供するアダプター。",
   "descriptionKey": "vimeoAdapter.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "1.1.6",
+  "version": "1.2.0",
   "minAppVersion": "0.1.0",
   "type": "extension",
-  "permissions": ["media:read", "media:write", "metadata:write"],
-  "hooks": ["app-started", "web-bookmark:registered", "media-indexed", "preview-action"],
-  "entry": { "js": "plugins/main.js" },
-  "panelStyle": "panel.css",
-  "dependsOn": ["web-bookmark"],
-  "group": "web-bookmark",
-  "locales": { "ja": "locales/ja.json", "en": "locales/en.json" },
-  "searchFilters": [
-    { "token": "site", "key": "site", "label": "サイト", "labelKey": "vimeoAdapter.searchFilters.site.label", "valueSource": "siteBadges" }
+  "permissions": [
+    "media:read",
+    "media:write",
+    "metadata:write",
+    "search:write",
+    "net:fetch:*.vimeo.com"
   ],
+  "hooks": [
+    "app-started",
+    "web-bookmark:registered",
+    "web-bookmark:thumbnail-fallback",
+    "web-bookmark:title",
+    "media-indexed",
+    "preview-action"
+  ],
+  "entry": {
+    "js": "plugins/main.js"
+  },
+  "panelStyle": "panel.css",
+  "dependsOn": [
+    "web-bookmark"
+  ],
+  "group": "web-bookmark",
+  "locales": {
+    "ja": "locales/ja.json",
+    "en": "locales/en.json"
+  },
+  "searchFilters": [
+    {
+      "token": "site",
+      "key": "site",
+      "label": "サイト",
+      "labelKey": "vimeoAdapter.searchFilters.site.label",
+      "valueSource": "siteBadges"
+    }
+  ],
+  "metadataLabels": {
+    "site": {
+      "label": "サイト",
+      "labelKey": "vimeoAdapter.metadata.site"
+    },
+    "title": {
+      "label": "作品名",
+      "labelKey": "vimeoAdapter.metadata.title"
+    },
+    "author": {
+      "label": "投稿者",
+      "labelKey": "vimeoAdapter.metadata.author"
+    },
+    "published": {
+      "label": "投稿日",
+      "labelKey": "vimeoAdapter.metadata.published"
+    },
+    "description": {
+      "label": "説明",
+      "labelKey": "vimeoAdapter.metadata.description"
+    }
+  },
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 9c2 0 3 2.5 4 5 1-2 2-5 4-5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
 }

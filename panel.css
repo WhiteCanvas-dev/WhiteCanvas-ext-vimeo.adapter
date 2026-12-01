@@ -45,3 +45,17 @@
 .vimeo-refresh:hover span { opacity: 1; }
 .vimeo-refresh__ja:not(:lang(ja)) { display: none; }
 .vimeo-refresh__en:lang(ja) { display: none; }
+
+/* 取れなかったときの知らせ（T322）。文言は日英の両方を入れてあり、表示言語で片方を隠す */
+.vimeo-notice {
+  margin: 2px 0;
+  padding: 6px 8px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--skin-text-primary);
+  background: color-mix(in srgb, var(--wc-color-warning) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--wc-color-warning) 45%, transparent);
+  border-radius: 4px;
+}
+.vimeo-notice__ja:not(:lang(ja)) { display: none; }
+.vimeo-notice__en:lang(ja) { display: none; }

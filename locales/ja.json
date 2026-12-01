@@ -1,4 +1,9 @@
 {
   "vimeoAdapter.searchFilters.site.label": "サイト",
-  "vimeoAdapter.manifest.description": "Vimeo URL の動画情報を web-bookmark に提供するアダプター。"
+  "vimeoAdapter.manifest.description": "Vimeo の動画の情報（作品名・投稿者・長さ・投稿日・説明）を web-bookmark に提供するアダプター。",
+  "vimeoAdapter.metadata.site": "サイト",
+  "vimeoAdapter.metadata.title": "作品名",
+  "vimeoAdapter.metadata.author": "投稿者",
+  "vimeoAdapter.metadata.published": "投稿日",
+  "vimeoAdapter.metadata.description": "説明"
 }
