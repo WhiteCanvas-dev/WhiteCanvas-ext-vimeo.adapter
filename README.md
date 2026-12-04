@@ -2,7 +2,7 @@
 
 # Vimeo Adapter
 
-Adds video details to Vimeo links you register as web bookmarks. It works with the core "Web ブックマーク登録" (Web bookmark) extension, which fetches the page title and thumbnail.
+Adds video details to Vimeo links you register as web bookmarks. It works with the core "Web Bookmarks" extension, which fetches the page title and thumbnail.
 
 ## What it does
 
@@ -29,7 +29,7 @@ Register a Vimeo URL with the Web bookmark button in the icon panel. Nothing els
 - When the details cannot be fetched (the video was removed, is private, or does not allow embedding), the right panel says so. The previous details are kept.
 - A showcase page (`vimeo.com/showcase/<number>` alone) is a collection, not a video, so it gets only the icon.
 - Bookmarks registered with an older version get the details when you use "Refresh info" or "Refresh Metadata".
-- It needs the "Web ブックマーク登録" extension. In the Extension panel, it is listed under that extension.
+- It needs the "Web Bookmarks" extension. In the Extension panel, it is listed under that extension.
 - This extension is not bundled with WhiteCanvas. Install it (or the Web Bookmark Pack) from Browse in the Extension panel.
 
 ## Source
