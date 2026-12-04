@@ -1,6 +1,6 @@
 {
   "vimeoAdapter.searchFilters.site.label": "Site",
-  "vimeoAdapter.manifest.description": "An adapter that provides Vimeo video details (title, uploader, length, upload date, description) to web-bookmark.",
+  "vimeoAdapter.manifest.description": "Vimeo details for your web bookmarks: title, uploader, length, upload date, and more.",
   "vimeoAdapter.metadata.site": "Site",
   "vimeoAdapter.metadata.title": "Title",
   "vimeoAdapter.metadata.author": "Uploader",

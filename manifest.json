@@ -1,10 +1,10 @@
 {
   "id": "vimeo.adapter",
   "name": "Vimeo Adapter",
-  "description": "Vimeo の動画の情報（作品名・投稿者・長さ・投稿日・説明）を web-bookmark に提供するアダプター。",
+  "description": "Vimeo の Web ブックマークに、作品名・投稿者・長さ・投稿日などの情報を付けます。",
   "descriptionKey": "vimeoAdapter.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "permissions": [
